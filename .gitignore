@@ -47,3 +47,6 @@ venv/
 *.evtx
 *.log
 confidential/
+
+# 符号是按 build 生成的缓存，不进版本库
+02_analysis/symbols/**/*.json.xz

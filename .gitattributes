@@ -6,3 +6,6 @@
 # page. Keep the BOM in the file and always check PowerShell scripts out with
 # CRLF so Chinese strings cannot break parsing on Chinese Windows hosts.
 *.ps1 text eol=crlf
+
+# POSIX shell scripts must keep LF, otherwise the shebang breaks on Linux/macOS.
+*.sh text eol=lf
